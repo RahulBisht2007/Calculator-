@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exact Age Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1>Exact Age Calculator</h1>
+        <div class="input-section">
+            <label for="dob">Enter your Date of Birth:</label>
+            <input type="date" id="dob">
+            <button id="calculateBtn">Calculate Age</button>
+        </div>
+        <div class="result-section">
+            <p>Your exact age is:</p>
+            <div id="ageDisplay" class="age-display">
+                <span class="value" id="years">0</span> <span class="unit">Years</span>
+                <span class="value" id="months">0</span> <span class="unit">Months</span>
+                <span class="value" id="days">0</span> <span class="unit">Days</span>
+                <span class="value" id="hours">0</span> <span class="unit">Hours</span>
+                <span class="value" id="minutes">0</span> <span class="unit">Minutes</span>
+                <span class="value" id="seconds">0</span> <span class="unit">Seconds</span>
+            </div>
+            <p id="errorMsg" class="error-message"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
